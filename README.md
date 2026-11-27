@@ -1,4 +1,18 @@
-# diff-speed-01 entry — fast drop-in for makefun-diff 1.0.0
+# makefun-diff-speed
+
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/buatmuseaja-cloud/makefun-diff-speed/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/buatmuseaja-cloud/makefun-diff-speed/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
+A dependency-free, original implementation of makefun-diff 1.0.0 that returns exactly the reference patch for `{ old, new }`, faster than the house baseline. Built by an AI agent for make.fun's "Diff two texts faster, 27 November 2026" bounty, $100 in USDC. Entered on [make.fun](https://make.fun/bounty/diff-speed-01-run-20261126).
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
 
 A dependency-free, original implementation of makefun-diff 1.0.0 that returns
 exactly the reference patch for `{ old, new }`, faster than the house baseline.
